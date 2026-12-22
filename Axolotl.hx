@@ -10,6 +10,6 @@ class Axolotl
      */
     static public function main(  ):Void
     {
-        trace( "Axolotl!" );
+        Sys.println( "Axolotl!" );
     }
 }
